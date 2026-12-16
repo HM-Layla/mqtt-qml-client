@@ -8,7 +8,7 @@ by a `QTcpSocket`-based client exposed to QML.
 
 ![CI](https://github.com/HM-Layla/mqtt-qml-client/actions/workflows/ci.yml/badge.svg)
 
-<!-- Add a screenshot: docs/screenshot.png -->
+![MQTT QML Client](docs/screenshot.png)
 
 ## Features
 
